@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Ficha de anamnese nutricional para o atendimento com Adriana Barros.">
+  <title>Adriana Barros · Nutricionista</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/pdf-lib.min.js" defer></script>
+  <script src="questions.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Adriana Barros, página inicial">
+        <img src="assets/adriana-barros.jpg" width="170" height="56" alt="Adriana Barros Nutricionista">
+      </a>
+      <nav class="site-nav" aria-label="Menu principal">
+        <a id="nav-home" href="#" aria-current="page">Início</a>
+        <a id="nav-form" href="#anamnese">Ficha de anamnese</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <section id="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-content">
+          <h1 id="home-title">Adriana Barros<span>Nutricionista</span></h1>
+          <p>Preencha sua ficha de anamnese antes da consulta. Suas respostas ajudam a Adriana a conhecer sua rotina, seu histórico de saúde e seus objetivos.</p>
+          <a class="button primary" href="#anamnese">Preencher ficha <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="petal rose"></div><div class="petal green"></div><div class="petal gold"></div>
+          <div class="logo-card"><img src="assets/adriana-barros.jpg" width="1536" height="504" alt=""></div>
+        </div>
+      </div>
+      <div class="home-note">
+        <strong>Preencha no navegador e salve em PDF</strong>
+        <p>Suas respostas ficam nesta aba enquanto você preenche. O PDF é gerado neste dispositivo.</p>
+      </div>
+    </section>
+
+    <section id="anamnese" hidden aria-labelledby="form-title">
+      <div class="form-intro">
+        <h1 id="form-title">Ficha de Anamnese Nutricional</h1>
+        <p>Use as etapas abaixo para preencher suas respostas. Mantenha esta aba aberta até salvar o PDF.</p>
+      </div>
+      <div class="form-layout">
+        <aside>
+          <nav class="steps" aria-label="Etapas da ficha" id="step-nav"></nav>
+          <p class="aside-note">As respostas ficam nesta aba enquanto ela estiver aberta. A ficha não é enviada automaticamente.</p>
+        </aside>
+        <div class="form-card">
+          <div class="progress-row">
+            <span id="progress-label"></span>
+            <progress id="progress" max="7" value="1" aria-labelledby="progress-label"></progress>
+          </div>
+          <div id="question-panels" data-private></div>
+          <section id="review" hidden aria-labelledby="review-title">
+            <h2 id="review-title" tabindex="-1">Revisar e salvar</h2>
+            <p id="review-copy">Revise as respostas por etapa e baixe a ficha preenchida no modelo da Adriana.</p>
+            <ul id="review-list"></ul>
+            <div class="export-actions">
+              <button id="download" class="button primary" type="button">Baixar PDF preenchido <span aria-hidden="true">↓</span></button>
+              <button id="share" class="button secondary" type="button" hidden>Compartilhar PDF</button>
+            </div>
+            <p id="share-hint" class="hint" hidden>Use o menu do dispositivo para escolher o aplicativo e conferir o destinatário antes de enviar.</p>
+          </section>
+          <p id="status" class="status" role="status"></p>
+          <div class="step-actions">
+            <button id="back" class="button secondary" type="button"><span aria-hidden="true">←</span> Anterior</button>
+            <button id="next" class="button primary" type="button">Continuar <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <noscript><p>Ative o JavaScript para preencher a ficha no navegador. <a href="assets/ficha.pdf" download>Baixar ficha em branco</a>.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <span>Adriana Barros · Nutricionista</span>
+    <a href="assets/ficha.pdf" download>Baixar ficha em branco <span aria-hidden="true">↓</span></a>
+  </footer>
+</body>
+</html>
