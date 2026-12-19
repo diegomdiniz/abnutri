@@ -1,6 +1,6 @@
 # Adriana Barros Nutricionista
 
-Site estático em português com um formulário em seis etapas e uma tela de revisão. Cada pergunta e opção corresponde a um campo do PDF aprovado. O PDF preenchido é gerado no navegador, preserva o modelo A4 de oito páginas e continua editável.
+Site estático em português. A página inicial apresenta a identidade da Adriana e leva à página da ficha em `/ficha/`, com seis etapas e uma tela de revisão. Cada pergunta e opção corresponde a um campo do PDF aprovado. O PDF preenchido é gerado no navegador, preserva o modelo A4 de oito páginas e continua editável.
 
 ## Executar localmente
 

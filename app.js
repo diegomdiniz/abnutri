@@ -8,7 +8,7 @@ const download = byId('download');
 const share = byId('share');
 const hint = byId('share-hint');
 const status = byId('status');
-const pdfPath = 'assets/ficha.pdf';
+const pdfPath = byId('blank-pdf').href;
 const pdfName = 'Ficha_Anamnese_Nutricional_Preenchida.pdf';
 const questions = new Map();
 let activeStep = 0;
@@ -115,22 +115,6 @@ function showStep(index, focus = false) {
   byId('progress').value = index + 1;
   describe();
   if (focus) (finalStep ? byId('review-title') : headings[index]).focus();
-}
-
-function showPage() {
-  const onForm = location.hash === '#anamnese';
-  const form = byId('anamnese');
-  const changed = form.hidden === onForm;
-  form.hidden = !onForm;
-  byId('home').hidden = onForm;
-  for (const [id, current] of [['nav-home', !onForm], ['nav-form', onForm]]) {
-    if (current) byId(id).setAttribute('aria-current', 'page');
-    else byId(id).removeAttribute('aria-current');
-  }
-  if (changed) {
-    byId('conteudo').focus({ preventScroll: true });
-    window.scrollTo(0, 0);
-  }
 }
 
 function fieldMessage(id, message) {
@@ -245,6 +229,4 @@ document.querySelector('.skip').addEventListener('click', (event) => {
   event.preventDefault();
   byId('conteudo').focus();
 });
-window.addEventListener('hashchange', showPage);
 showStep(0);
-showPage();
